@@ -1,0 +1,14 @@
+[project]
+name = "gnn-adr-prediction-main"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "pandas>=2.3.3",
+    "rdkit>=2025.9.1",
+    "scikit-learn>=1.7.2",
+    "torch>=2.9.0",
+    "torch-geometric>=2.7.0",
+]
